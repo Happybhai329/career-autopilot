@@ -1,0 +1,33 @@
+# Secrets & Environment Configuration
+.env
+.env.*
+!.env.example
+
+# Persistent Authenticated Browser Sessions & Cookies (NEVER COMMIT)
+.browser_session/
+
+# Application Telemetry, Logs & Audit Screenshots
+outputs/
+logs/
+*.csv
+*.png
+*.jpg
+
+# Local Resumes & Documents
+resumes/
+*.pdf
+*.docx
+
+# Python Artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# OS / Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
